@@ -1,0 +1,6 @@
+{
+  "name": "Opportunity OS",
+  "description": "Personal opportunity discovery, evaluation, application tracking, AI training, and ML competition execution system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
